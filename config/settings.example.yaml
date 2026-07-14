@@ -1,0 +1,17 @@
+gemini:
+  api_key: "YOUR_GEMINI_API_KEY"
+
+youtube:
+  client_id: "YOUR_YOUTUBE_CLIENT_ID"
+  client_secret: "YOUR_YOUTUBE_CLIENT_SECRET"
+
+niches:
+  - "AI"
+  - "Automation"
+  - "Tech"
+  - "AI and human neuroscience"
+  - "IT"
+  - "Gaming"
+  - "Server management"
+  - "Cybersecurity"
+  - "Networking"
